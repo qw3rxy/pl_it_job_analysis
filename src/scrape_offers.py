@@ -16,7 +16,7 @@ OUTPUT_FILE = RAW_DIR / "offers.jsonl"
 TARGET_CATEGORIES = {"data", "analytics", "ai", "python"}
 
 # Для першого тесту ставимо 20. Коли перевіримо — зміниш на None (качати всі)!
-MAX_OFFERS = 20
+MAX_OFFERS = None
 SLEEP_SECONDS = 1.2
 
 
